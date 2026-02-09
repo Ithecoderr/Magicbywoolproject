@@ -1,0 +1,368 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ashai\\OneDrive\\Documents\\Projects\\Magicbywoolproject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{72BCBD00-3359-479B-BC6C-0A02C2EFBD1C}|Magicbywoolproject\\Magicbywoolproject.csproj|c:\\users\\ashai\\onedrive\\documents\\projects\\magicbywoolproject\\magicbywoolproject\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{72BCBD00-3359-479B-BC6C-0A02C2EFBD1C}|Magicbywoolproject\\Magicbywoolproject.csproj|solutionrelative:magicbywoolproject\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72BCBD00-3359-479B-BC6C-0A02C2EFBD1C}|Magicbywoolproject\\Magicbywoolproject.csproj|c:\\users\\ashai\\onedrive\\documents\\projects\\magicbywoolproject\\magicbywoolproject\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72BCBD00-3359-479B-BC6C-0A02C2EFBD1C}|Magicbywoolproject\\Magicbywoolproject.csproj|solutionrelative:magicbywoolproject\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72BCBD00-3359-479B-BC6C-0A02C2EFBD1C}|Magicbywoolproject\\Magicbywoolproject.csproj|c:\\users\\ashai\\onedrive\\documents\\projects\\magicbywoolproject\\magicbywoolproject\\content\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{72BCBD00-3359-479B-BC6C-0A02C2EFBD1C}|Magicbywoolproject\\Magicbywoolproject.csproj|solutionrelative:magicbywoolproject\\content\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72BCBD00-3359-479B-BC6C-0A02C2EFBD1C}|Magicbywoolproject\\Magicbywoolproject.csproj|c:\\users\\ashai\\onedrive\\documents\\projects\\magicbywoolproject\\magicbywoolproject\\about.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{72BCBD00-3359-479B-BC6C-0A02C2EFBD1C}|Magicbywoolproject\\Magicbywoolproject.csproj|solutionrelative:magicbywoolproject\\about.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72BCBD00-3359-479B-BC6C-0A02C2EFBD1C}|Magicbywoolproject\\Magicbywoolproject.csproj|c:\\users\\ashai\\onedrive\\documents\\projects\\magicbywoolproject\\magicbywoolproject\\register.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72BCBD00-3359-479B-BC6C-0A02C2EFBD1C}|Magicbywoolproject\\Magicbywoolproject.csproj|solutionrelative:magicbywoolproject\\register.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72BCBD00-3359-479B-BC6C-0A02C2EFBD1C}|Magicbywoolproject\\Magicbywoolproject.csproj|C:\\Users\\ashai\\OneDrive\\Documents\\Projects\\Magicbywoolproject\\magicbywoolproject\\register.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{72BCBD00-3359-479B-BC6C-0A02C2EFBD1C}|Magicbywoolproject\\Magicbywoolproject.csproj|solutionrelative:magicbywoolproject\\register.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72BCBD00-3359-479B-BC6C-0A02C2EFBD1C}|Magicbywoolproject\\Magicbywoolproject.csproj|c:\\users\\ashai\\onedrive\\documents\\projects\\magicbywoolproject\\magicbywoolproject\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72BCBD00-3359-479B-BC6C-0A02C2EFBD1C}|Magicbywoolproject\\Magicbywoolproject.csproj|solutionrelative:magicbywoolproject\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72BCBD00-3359-479B-BC6C-0A02C2EFBD1C}|Magicbywoolproject\\Magicbywoolproject.csproj|C:\\Users\\ashai\\OneDrive\\Documents\\Projects\\Magicbywoolproject\\magicbywoolproject\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{72BCBD00-3359-479B-BC6C-0A02C2EFBD1C}|Magicbywoolproject\\Magicbywoolproject.csproj|solutionrelative:magicbywoolproject\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72BCBD00-3359-479B-BC6C-0A02C2EFBD1C}|Magicbywoolproject\\Magicbywoolproject.csproj|c:\\users\\ashai\\onedrive\\documents\\projects\\magicbywoolproject\\magicbywoolproject\\product.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72BCBD00-3359-479B-BC6C-0A02C2EFBD1C}|Magicbywoolproject\\Magicbywoolproject.csproj|solutionrelative:magicbywoolproject\\product.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72BCBD00-3359-479B-BC6C-0A02C2EFBD1C}|Magicbywoolproject\\Magicbywoolproject.csproj|c:\\users\\ashai\\onedrive\\documents\\projects\\magicbywoolproject\\magicbywoolproject\\shop.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72BCBD00-3359-479B-BC6C-0A02C2EFBD1C}|Magicbywoolproject\\Magicbywoolproject.csproj|solutionrelative:magicbywoolproject\\shop.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72BCBD00-3359-479B-BC6C-0A02C2EFBD1C}|Magicbywoolproject\\Magicbywoolproject.csproj|c:\\users\\ashai\\onedrive\\documents\\projects\\magicbywoolproject\\magicbywoolproject\\product.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{72BCBD00-3359-479B-BC6C-0A02C2EFBD1C}|Magicbywoolproject\\Magicbywoolproject.csproj|solutionrelative:magicbywoolproject\\product.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72BCBD00-3359-479B-BC6C-0A02C2EFBD1C}|Magicbywoolproject\\Magicbywoolproject.csproj|C:\\Users\\ashai\\OneDrive\\Documents\\Projects\\Magicbywoolproject\\magicbywoolproject\\shop.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{72BCBD00-3359-479B-BC6C-0A02C2EFBD1C}|Magicbywoolproject\\Magicbywoolproject.csproj|solutionrelative:magicbywoolproject\\shop.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72BCBD00-3359-479B-BC6C-0A02C2EFBD1C}|Magicbywoolproject\\Magicbywoolproject.csproj|c:\\users\\ashai\\onedrive\\documents\\projects\\magicbywoolproject\\magicbywoolproject\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{72BCBD00-3359-479B-BC6C-0A02C2EFBD1C}|Magicbywoolproject\\Magicbywoolproject.csproj|solutionrelative:magicbywoolproject\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72BCBD00-3359-479B-BC6C-0A02C2EFBD1C}|Magicbywoolproject\\Magicbywoolproject.csproj|c:\\users\\ashai\\onedrive\\documents\\projects\\magicbywoolproject\\magicbywoolproject\\home.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{72BCBD00-3359-479B-BC6C-0A02C2EFBD1C}|Magicbywoolproject\\Magicbywoolproject.csproj|solutionrelative:magicbywoolproject\\home.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72BCBD00-3359-479B-BC6C-0A02C2EFBD1C}|Magicbywoolproject\\Magicbywoolproject.csproj|c:\\users\\ashai\\onedrive\\documents\\projects\\magicbywoolproject\\magicbywoolproject\\default.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72BCBD00-3359-479B-BC6C-0A02C2EFBD1C}|Magicbywoolproject\\Magicbywoolproject.csproj|solutionrelative:magicbywoolproject\\default.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72BCBD00-3359-479B-BC6C-0A02C2EFBD1C}|Magicbywoolproject\\Magicbywoolproject.csproj|c:\\users\\ashai\\onedrive\\documents\\projects\\magicbywoolproject\\magicbywoolproject\\site.master.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72BCBD00-3359-479B-BC6C-0A02C2EFBD1C}|Magicbywoolproject\\Magicbywoolproject.csproj|solutionrelative:magicbywoolproject\\site.master.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72BCBD00-3359-479B-BC6C-0A02C2EFBD1C}|Magicbywoolproject\\Magicbywoolproject.csproj|c:\\users\\ashai\\onedrive\\documents\\projects\\magicbywoolproject\\magicbywoolproject\\site.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72BCBD00-3359-479B-BC6C-0A02C2EFBD1C}|Magicbywoolproject\\Magicbywoolproject.csproj|solutionrelative:magicbywoolproject\\site.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72BCBD00-3359-479B-BC6C-0A02C2EFBD1C}|Magicbywoolproject\\Magicbywoolproject.csproj|c:\\users\\ashai\\onedrive\\documents\\projects\\magicbywoolproject\\magicbywoolproject\\site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{72BCBD00-3359-479B-BC6C-0A02C2EFBD1C}|Magicbywoolproject\\Magicbywoolproject.csproj|solutionrelative:magicbywoolproject\\site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72BCBD00-3359-479B-BC6C-0A02C2EFBD1C}|Magicbywoolproject\\Magicbywoolproject.csproj|C:\\Users\\ashai\\OneDrive\\Documents\\Projects\\Magicbywoolproject\\magicbywoolproject\\home.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72BCBD00-3359-479B-BC6C-0A02C2EFBD1C}|Magicbywoolproject\\Magicbywoolproject.csproj|solutionrelative:magicbywoolproject\\home.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72BCBD00-3359-479B-BC6C-0A02C2EFBD1C}|Magicbywoolproject\\Magicbywoolproject.csproj|C:\\Users\\ashai\\OneDrive\\Documents\\Projects\\Magicbywoolproject\\magicbywoolproject\\styles\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{72BCBD00-3359-479B-BC6C-0A02C2EFBD1C}|Magicbywoolproject\\Magicbywoolproject.csproj|solutionrelative:magicbywoolproject\\styles\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Global.asax.cs",
+              "DocumentMoniker": "C:\\Users\\ashai\\OneDrive\\Documents\\Projects\\Magicbywoolproject\\Magicbywoolproject\\Global.asax.cs",
+              "RelativeDocumentMoniker": "Magicbywoolproject\\Global.asax.cs",
+              "ToolTip": "C:\\Users\\ashai\\OneDrive\\Documents\\Projects\\Magicbywoolproject\\Magicbywoolproject\\Global.asax.cs",
+              "RelativeToolTip": "Magicbywoolproject\\Global.asax.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T08:44:45.581Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Site.css",
+              "DocumentMoniker": "C:\\Users\\ashai\\OneDrive\\Documents\\Projects\\Magicbywoolproject\\Magicbywoolproject\\Content\\Site.css",
+              "RelativeDocumentMoniker": "Magicbywoolproject\\Content\\Site.css",
+              "ToolTip": "C:\\Users\\ashai\\OneDrive\\Documents\\Projects\\Magicbywoolproject\\Magicbywoolproject\\Content\\Site.css",
+              "RelativeToolTip": "Magicbywoolproject\\Content\\Site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAPEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-01-19T08:43:54.769Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "About.aspx",
+              "DocumentMoniker": "C:\\Users\\ashai\\OneDrive\\Documents\\Projects\\Magicbywoolproject\\Magicbywoolproject\\About.aspx",
+              "RelativeDocumentMoniker": "Magicbywoolproject\\About.aspx",
+              "ToolTip": "C:\\Users\\ashai\\OneDrive\\Documents\\Projects\\Magicbywoolproject\\Magicbywoolproject\\About.aspx",
+              "RelativeToolTip": "Magicbywoolproject\\About.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-01-19T08:43:10.306Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Register.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\ashai\\OneDrive\\Documents\\Projects\\Magicbywoolproject\\Magicbywoolproject\\Register.aspx.cs",
+              "RelativeDocumentMoniker": "Magicbywoolproject\\Register.aspx.cs",
+              "ToolTip": "C:\\Users\\ashai\\OneDrive\\Documents\\Projects\\Magicbywoolproject\\Magicbywoolproject\\Register.aspx.cs",
+              "RelativeToolTip": "Magicbywoolproject\\Register.aspx.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAqwCIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T08:42:18.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Login.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\ashai\\OneDrive\\Documents\\Projects\\Magicbywoolproject\\Magicbywoolproject\\Login.aspx.cs",
+              "RelativeDocumentMoniker": "Magicbywoolproject\\Login.aspx.cs",
+              "ToolTip": "C:\\Users\\ashai\\OneDrive\\Documents\\Projects\\Magicbywoolproject\\Magicbywoolproject\\Login.aspx.cs",
+              "RelativeToolTip": "Magicbywoolproject\\Login.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T08:40:25.163Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\ashai\\OneDrive\\Documents\\Projects\\Magicbywoolproject\\Magicbywoolproject\\Web.config",
+              "RelativeDocumentMoniker": "Magicbywoolproject\\Web.config",
+              "ToolTip": "C:\\Users\\ashai\\OneDrive\\Documents\\Projects\\Magicbywoolproject\\Magicbywoolproject\\Web.config",
+              "RelativeToolTip": "Magicbywoolproject\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-01-19T08:00:19.859Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Product.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\ashai\\OneDrive\\Documents\\Projects\\Magicbywoolproject\\Magicbywoolproject\\Product.aspx.cs",
+              "RelativeDocumentMoniker": "Magicbywoolproject\\Product.aspx.cs",
+              "ToolTip": "C:\\Users\\ashai\\OneDrive\\Documents\\Projects\\Magicbywoolproject\\Magicbywoolproject\\Product.aspx.cs",
+              "RelativeToolTip": "Magicbywoolproject\\Product.aspx.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAUwFsAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T08:34:47.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Shop.aspx",
+              "DocumentMoniker": "C:\\Users\\ashai\\OneDrive\\Documents\\Projects\\Magicbywoolproject\\Magicbywoolproject\\Shop.aspx",
+              "RelativeDocumentMoniker": "Magicbywoolproject\\Shop.aspx",
+              "ToolTip": "C:\\Users\\ashai\\OneDrive\\Documents\\Projects\\Magicbywoolproject\\Magicbywoolproject\\Shop.aspx",
+              "RelativeToolTip": "Magicbywoolproject\\Shop.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-02T13:14:14.796Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Product.aspx",
+              "DocumentMoniker": "C:\\Users\\ashai\\OneDrive\\Documents\\Projects\\Magicbywoolproject\\Magicbywoolproject\\Product.aspx",
+              "RelativeDocumentMoniker": "Magicbywoolproject\\Product.aspx",
+              "ToolTip": "C:\\Users\\ashai\\OneDrive\\Documents\\Projects\\Magicbywoolproject\\Magicbywoolproject\\Product.aspx",
+              "RelativeToolTip": "Magicbywoolproject\\Product.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-02T13:40:54.619Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Shop.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\ashai\\OneDrive\\Documents\\Projects\\Magicbywoolproject\\Magicbywoolproject\\Shop.aspx.cs",
+              "RelativeDocumentMoniker": "Magicbywoolproject\\Shop.aspx.cs",
+              "ToolTip": "C:\\Users\\ashai\\OneDrive\\Documents\\Projects\\Magicbywoolproject\\Magicbywoolproject\\Shop.aspx.cs",
+              "RelativeToolTip": "Magicbywoolproject\\Shop.aspx.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T08:29:25.55Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Register.aspx",
+              "DocumentMoniker": "C:\\Users\\ashai\\OneDrive\\Documents\\Projects\\Magicbywoolproject\\Magicbywoolproject\\Register.aspx",
+              "RelativeDocumentMoniker": "Magicbywoolproject\\Register.aspx",
+              "ToolTip": "C:\\Users\\ashai\\OneDrive\\Documents\\Projects\\Magicbywoolproject\\Magicbywoolproject\\Register.aspx",
+              "RelativeToolTip": "Magicbywoolproject\\Register.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-02T13:13:57.613Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Default.aspx",
+              "DocumentMoniker": "C:\\Users\\ashai\\OneDrive\\Documents\\Projects\\Magicbywoolproject\\Magicbywoolproject\\Default.aspx",
+              "RelativeDocumentMoniker": "Magicbywoolproject\\Default.aspx",
+              "ToolTip": "C:\\Users\\ashai\\OneDrive\\Documents\\Projects\\Magicbywoolproject\\Magicbywoolproject\\Default.aspx",
+              "RelativeToolTip": "Magicbywoolproject\\Default.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-01-19T08:21:25.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Login.aspx",
+              "DocumentMoniker": "C:\\Users\\ashai\\OneDrive\\Documents\\Projects\\Magicbywoolproject\\Magicbywoolproject\\Login.aspx",
+              "RelativeDocumentMoniker": "Magicbywoolproject\\Login.aspx",
+              "ToolTip": "C:\\Users\\ashai\\OneDrive\\Documents\\Projects\\Magicbywoolproject\\Magicbywoolproject\\Login.aspx",
+              "RelativeToolTip": "Magicbywoolproject\\Login.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-02T13:13:44.072Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Home.aspx",
+              "DocumentMoniker": "C:\\Users\\ashai\\OneDrive\\Documents\\Projects\\Magicbywoolproject\\Magicbywoolproject\\Home.aspx",
+              "RelativeDocumentMoniker": "Magicbywoolproject\\Home.aspx",
+              "ToolTip": "C:\\Users\\ashai\\OneDrive\\Documents\\Projects\\Magicbywoolproject\\Magicbywoolproject\\Home.aspx",
+              "RelativeToolTip": "Magicbywoolproject\\Home.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-12-02T13:12:59.066Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Default.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\ashai\\OneDrive\\Documents\\Projects\\Magicbywoolproject\\Magicbywoolproject\\Default.aspx.designer.cs",
+              "RelativeDocumentMoniker": "Magicbywoolproject\\Default.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\ashai\\OneDrive\\Documents\\Projects\\Magicbywoolproject\\Magicbywoolproject\\Default.aspx.designer.cs",
+              "RelativeToolTip": "Magicbywoolproject\\Default.aspx.designer.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABgAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T08:22:14.601Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Site.Master.designer.cs",
+              "DocumentMoniker": "C:\\Users\\ashai\\OneDrive\\Documents\\Projects\\Magicbywoolproject\\Magicbywoolproject\\Site.Master.designer.cs",
+              "RelativeDocumentMoniker": "Magicbywoolproject\\Site.Master.designer.cs",
+              "ToolTip": "C:\\Users\\ashai\\OneDrive\\Documents\\Projects\\Magicbywoolproject\\Magicbywoolproject\\Site.Master.designer.cs",
+              "RelativeToolTip": "Magicbywoolproject\\Site.Master.designer.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAswA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T08:16:23.807Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Site.Master.cs",
+              "DocumentMoniker": "C:\\Users\\ashai\\OneDrive\\Documents\\Projects\\Magicbywoolproject\\Magicbywoolproject\\Site.Master.cs",
+              "RelativeDocumentMoniker": "Magicbywoolproject\\Site.Master.cs",
+              "ToolTip": "C:\\Users\\ashai\\OneDrive\\Documents\\Projects\\Magicbywoolproject\\Magicbywoolproject\\Site.Master.cs",
+              "RelativeToolTip": "Magicbywoolproject\\Site.Master.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T08:14:25.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Site.Master",
+              "DocumentMoniker": "C:\\Users\\ashai\\OneDrive\\Documents\\Projects\\Magicbywoolproject\\Magicbywoolproject\\Site.Master",
+              "RelativeDocumentMoniker": "Magicbywoolproject\\Site.Master",
+              "ToolTip": "C:\\Users\\ashai\\OneDrive\\Documents\\Projects\\Magicbywoolproject\\Magicbywoolproject\\Site.Master",
+              "RelativeToolTip": "Magicbywoolproject\\Site.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-01-19T08:02:48.857Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Home.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\ashai\\OneDrive\\Documents\\Projects\\Magicbywoolproject\\Magicbywoolproject\\Home.aspx.cs",
+              "RelativeDocumentMoniker": "Magicbywoolproject\\Home.aspx.cs",
+              "ToolTip": "C:\\Users\\ashai\\OneDrive\\Documents\\Projects\\Magicbywoolproject\\Magicbywoolproject\\Home.aspx.cs",
+              "RelativeToolTip": "Magicbywoolproject\\Home.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-14T16:18:16.465Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "style.css",
+              "DocumentMoniker": "C:\\Users\\ashai\\OneDrive\\Documents\\Projects\\Magicbywoolproject\\Magicbywoolproject\\Styles\\style.css",
+              "RelativeDocumentMoniker": "Magicbywoolproject\\Styles\\style.css",
+              "ToolTip": "C:\\Users\\ashai\\OneDrive\\Documents\\Projects\\Magicbywoolproject\\Magicbywoolproject\\Styles\\style.css",
+              "RelativeToolTip": "Magicbywoolproject\\Styles\\style.css",
+              "ViewState": "AgIAAEEAAAAAAAAAAAA7wFsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-02T13:28:07.325Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
